@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid layout</title>
+    <style>
+        .container {
+            display: grid;
+            /* grid-template-columns: 200px 300px 600px;
+            grid-template-columns: 1fr 3fr 5fr;*/
+            grid-template-columns: repeat(4, 100px);
+            grid-gap: 10px;
+            grid-auto-rows: minmax(50px, auto);
+            grid-template-columns: max-content(100px, auto);
+            background-color: aqua;
+        }
+
+        .items {
+            background-color: lightcoral;
+            border: 3px solid green;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="items">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Lorem ipsum, dolor sit amet
+            consectetur adipisicing elit. Ad magni commodi aperiam aspernatur ut? Nesciunt voluptate commodi vel ab,
+            enim modi numquam alias repellendus accusamus similique illum unde eligendi quisquam. Rem, dignissimos
+            libero facilis ullam fuga culpa nemo earum quia dolores, nihil illo tempora. Inventore iusto aperiam eius
+            ipsum excepturi autem error?Box 1</div>
+        <div class="items">Box 2</div>
+        <div class="items">Box 3</div>
+        <div class="items">Box 4</div>
+        <div class="items">Box 5</div>
+        <div class="items">Box 6</div>
+
+    </div>
+</body>
+
+</html>
