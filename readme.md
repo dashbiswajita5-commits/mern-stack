@@ -787,3 +787,150 @@ node.event = () => {
 
 pratice task:-
 - create a toggle button that changes the screen to dark mode when clicked & light mode when clicked again.
+
+
+Synchronous :-
+- it means the code runs in a particular sequence of instruction give in the program.
+- Each instruction waits for the privious instruction to complete it's execution.
+ex.
+console.log("one")
+console.log("two")
+console.log("three")
+
+output -> one two three
+
+Asynchronous :-
+- Due to synchronous programing, sometimes imp. instruction get blocked due to some privious instruction, which causes a delay in the UI.
+
+
+-> asynchronous code execution allows to execute next instruction immedeately and doesnot block the flow.
+
+ex.
+console.log("one")
+console.log("two")
+setTimeout(()=>{
+   console.log("three)
+},4000)
+console.log("four")
+console.log("five")
+o/p-> 1,2,4,5,....3
+
+callback in javascript:-
+
+-> a callback function which passed as an argument of another function.
+
+ callback hell:-
+ -> it is a nested callback stacked below one after another forming a pyramid structure.
+
+ -> this style of prograaming becomes difficult to understand and manage.
+
+
+ Promise in javascript :-
+ - it is a solution of callback hell.
+ - stntax :-
+ let promise = new Promise ((reslove,reject) =>{
+  //satement
+ })
+- a javascript promise object can be ->>
+1. pending -> the result is undefined
+2. resloved -> the result is a value (fulfilled)
+3. reject -> the result is an error
+
+- promise.then((res) => (.....))
+- promise.catch((err) =>{
+
+})
+- promise.catch((err) => {
+  //statement
+})
+
+Async & Await in JS ->
+- async function always return a promise.
+- syntax :-
+async function myFunc(){
+  //statement
+}
+note- await pauses the execution of its surrounding asyn function untill the promise is settled.
+
+API Handling/fetch API :-
+- the fetch API provides an interface for fetching data.
+- it uses request & responding object.
+- the fetch() methods is used to fetch a data.
+- syntax :-
+ let demo = fetch(URL)
+
+//josn -> javascript object notation 
+
+Status code of Node JS :-
+- 200 -> OK
+- 201 -> Created
+- 202 -> accepted
+- 300 -> multiple choice
+- 302 -> found
+- 400 -> bad request
+- 402 -> payment required
+- 404 -> not found
+- 406 -> not accept
+- 408 -> request timeout
+- 500 -> internal server error
+- 502 -> bad gateway
+- 504 -> gateway timeout
+
+
+pratice  question :- (each 20 mark)
+
+1. create a counter in javascript(increment & decrement).
+2. create a simple web page with a button that changes text when cliked.
+
+
+React JS:-
+- react js is a fronted javascript library.
+- react was developed by the facebook by software eng jordan walke.
+- react is aslo known as react js or ReactJS.
+- basically react is a tool for building UI(user interface) components.
+
+NPX:-
+- npx stands for node package execute.
+- pupose -> it is an npm package runner bundle automatically with npm.
+- function -> it allows you to run & execute javascript package directly from the npm without needing to install them permanently.
+- storage -> it download the package to a temporary cache memory, execute the command & clear it up right after.
+
+NPM:-
+- nmp stands for node package manager.
+- purpose -> it is the default package manager for node js.
+- function -> it installs, updates & deletes javascript packages and dependencies for our project.
+- storage -> it saves package permanetlly either locally inside our project's "node modules" folder or globally on our system.
+
+React js history:-
+- lastest version of react js is 19.2.7.
+- initial release to the public was in july 2013.
+- it was 1st used in 2011 for facebook's newsfeed features.
+- initially react gained lots of hate for the mix of js + HTML but in later stage or now these days 45% of s/w developer used react js as the core library for s/w development.
+- ".jsx" is the extension of react js.
+- jsx stands for 'javascript XML' means javascript + html.
+
+-------------------------------------------------------------------------------------------------
+
+- when you are installing react it will have multiple way to install and setup but there are 2 common way that we are using react js is
+1. CRA(create-react-app)
+2. Vite(fastest way to install react js)
+
+File structure of a react js folder ->
+1. readme.md -> 
+- we will use readme.md for white some description or outline of our project.
+2. package.json ->
+- it will keep scripts , versions details & dependency of our project.
+3. package-lock.json ->
+- it basically store dependency of package.json file.
+4. .gitignore ->
+- files & folder ignored by git tracking..
+5. src(source folder) -> 
+- it is the main source folder where we can create file & write code in it.
+6. Public ->  
+- Public is used to take our website logo that show publically and we can store images and videos in that public folder by creating separate separate folder.
+7. node_modules -> 
+Auto manages external dependencies that need for execute the project and we can say it is the god father of the react js.
+
+NOTE- boiler print code - 
+RAFCE -React arrow function component expression.
+RFCE - React functional component expression.
