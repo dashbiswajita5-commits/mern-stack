@@ -934,3 +934,225 @@ Auto manages external dependencies that need for execute the project and we can 
 NOTE- boiler print code - 
 RAFCE -React arrow function component expression.
 RFCE - React functional component expression.
+
+React Hooks:-
+- Hooks allow functions to have access to state & other react features without using classes.
+- they provide direct API to react concept like props,state,context etc..
+- basically hook is a function that let us "hook into" react state and lifecycle feature fromfunctional components.
+- there are many types of hooks are there but most used hooks are..
+1. useState()
+2. useEffect()
+3. useRef()
+4. useMemo()
+5. useContext()
+6. useReducer()
+7. useCallback()
+
+1. useState() Hook in React->
+
+- the react useState() hook allows us to track the state of a functional component.
+- state generally refers to data or properties that need to be tracking in an application.
+
+import useState ->
+import {useState} from 'react'
+
+initialize useState ->
+- we initialize our state by calling useState in our function component.
+- useState accepts an initial state & return two value.
+
+ 1. the current state
+ 2. a function that updates the state
+
+syntax ->
+ const [state,setState] = useState("initial value")
+ex-> const [color,setState] = useState("red")
+
+Closure in javascript:-
+-------------------------
+- A closure is the combination of a function and it's lexical environment, allowing the function to access variable from it's outer scope even the outer function has finished execution.
+-practice Question:-
+    1.write a function createCounter() that...initialize private variable count = 0 ,return an object with two methods.-increment()-increases count by 1 and getCount()-return current count.
+    2.write a loop thet print number from 1 to 5 with a delay of 1sec each using setTimeout,but fix the closure issue.
+    3.create a function add(a) that returns another function which takes b and returns a+b.
+
+Spread Operator:-
+-------------------
+- The spread operator (...) in javascript is used to expand element of an array, objects or iterable into individual elements.
+- Simply we can say that spread operator allows you to unpack values from arrays or objects.
+
+Higher Order Function in javascript:-
+---------------------------------------
+- A function that takes another function as an argument or return a function.
+
+-----------------------------------------d-23-7-26
+UseEffect() Hook in react :-
+- it is a react hook that lets us perform side effect in function component, such as...
+  -> fecting data from an API 
+  -> updating that DOM
+  -> setting up timer
+  -> adding event listner
+
+synatx :-
+import {useEffect} from "react";
+useEffect (() => {
+  //add side effects here
+  return () => {
+    // clean up code (optional)
+  }
+}, [dependencies]);
+
+1. Runs on Every Render -> 
+- if you don't provide any dependecy array, the effect runs after every render.
+syntax :-
+
+useEffect(() => {
+  console.log("component rendered")
+})
+
+2. Runs only once (on mount)
+- pass an empty  dependency array [].
+syntax :-
+useEffect(() => {
+  console.log("component Mounted")
+},[]);
+
+3. Runs when dependency changes
+- the effects runs only when the "count/dependency" changes.
+syntax:-
+useEffect(() =>{
+  console.log("Component Mounted")
+}, [dependency]);
+
+4. cleanup function in useEffect
+- useful for removing event listener , clearing timer etc..
+syntax -
+useEffect (() => {
+  //add side effects here
+  return () => {
+    // clean up code (optional)
+  }
+}, [dependencies]);
+
+usrRef() hooks in raect:-
+
+-> useRef() is a react hook that let you store a value that does not cause re-render when it changes.
+
+how we use it-
+
+-> it stores a value using .current
+->it does not re-render the component when updated.
+
+used for-> 
+
+- accessing dom element
+- storing previoius value
+
+pratice question ->
+1. create a component that ->
+- has a state count 
+- uses useRef to store the previous value of count
+- show both :
+   - current count
+   - previous count
+
+2. create a component that ->
+- tracks how many times the the component rendered.
+- use useref
+- display render count in UI.
+
+3. create a component that ->
+- start a timer using setInterval 
+- store
+
+4. create a component that -> 
+    - display a div 
+    - show it's width on screen 
+    - uses useRef() to access DOM 
+
+use -> ref.current.offsetWidth
+
+5. create a component that -> 
+    - display "first render" on first load.
+    - display "updated" on subsequent renders
+
+use -> use boolean ref like : isFirstRender
+
+useMemo() Hooks in react JS :-
+- useMemo is a react hook that optimizes performance by caching(memoization) a value so it doesn't get recalculate on every render.
+- in simple words we can say - only recalculated when needed , otherwise reuse the old value.
+- syntax :-
+const memoization = useMemo (() => {
+  //expensive calculation
+  return result;
+},[dependency]);
+
+- it runs the function when dependency changes.
+- otherwise , it return the cached value (memoized value/ storage value)
+
+why use useMemo:-
+- it prevent unnecessary calculation.
+- improve performance 
+- useful for heavy computation / calculation.
+
+practice Question of useMemo -> 
+
+1. Remove duplicate from list (using useMemo)
+    - create an array with duplicate values. 
+    - arr = [1,2,2,3,4,4,5]
+    - use useMemo to return a unique list
+    - add an input field 
+
+2. Calculate total price 
+    - create a list of product 
+    - cart = [
+        {
+            name: 'Shirt', 
+            price: 500
+        }, 
+        {
+            name: 'Shoose', 
+            price: 1500
+        }, 
+        {
+            name: 'Cap', 
+            price: 300
+        }, 
+    ]
+    - calculate total price using useMemo() 
+    - add a text input
+
+3. Count Even Numbers 
+    - create a large array of numbers (ex. 1 to 10,000)
+    - count how many nubers are even
+    - use useMemo for counting 
+    - add another state (like toggle button)
+
+usecallback hooks in react js :-
+- useCallback is a react hook that remember a function so it doesn't get re-created on every render.
+Why we use it :-
+- in react , every time a component re-render & function are created again .
+- this can cause unnecessary re-render in child component.
+- so usecallback helps to prevent that problem.
+
+- syntax:-
+
+const memoizedFunction=useCallback(()=>{
+   //function logic
+},[dependencies])
+
+useContext Hooks in react :-
+
+
+useReducer Hooks in react js:-
+- useReducer is a react hook used to manage complex state logics.
+- we can say it is the powerful version of usesatae .
+- best to use , when -> 
+  - state has multiple values.
+  - logic is complex
+  - many action changes the state
+
+- syntax  :-
+const[state,dispatch] =userReducer(reducer,initialization);
+- where, state -> current value
+         dispatch -> function to send action
+         reducer -> function that updates the state
