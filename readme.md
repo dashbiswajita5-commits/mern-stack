@@ -422,7 +422,7 @@ variable in javascript :-
 - variable is a container to store some digital data inside it.
 - in js there are 3 variable are there...
 1. var:-
-- var is a type of variable which is uesd to changing the variable in laster stage.
+- var is a type of variable which is uesd to changing the variable in later stage.
 - var is used in older browser so now in these days we will don't use the most of the cases.
 2. let :-
 - let is a type of variable which is also used for changing the variable value in later stage.
@@ -462,7 +462,7 @@ Datatype in javascript :-
 
 ex. let arr =[34,36,25]
 2. object:-
-- object is a reference datatype where we can store more than one element in a single frame.
+- object is a reference datatype where we can store mo re than one element in a single frame.
 - mainly objects are working on (key:value) pair.
 ex.
 let hari = {
@@ -596,7 +596,7 @@ string interpolation :-
 - to create string by doing substitution of placeholder.
 - ex. -> string text ${expression} string text.
 
-escape symbol in string :-
+escape symbol in string :-  
 1. \n -> new line
 2. \t -> new tab
 
@@ -639,7 +639,9 @@ pratice question ->
 2. for a given array with price of 5 items -> [789,543,590,432,489].
 all items have an offer of 10 % off of them. change the array to store final price after applying offer.
 
+
 Function in javascript :-
+
 - it is a block of code thst perform specific task, can be invoke or called whenever we need.
 - ex. (in-build function)
  
@@ -704,8 +706,7 @@ Map Method/function in js:-
 
   arr.map(callbackFunction (value,index,array))
 
-
-  Filter method/fuinction in js:-
+ Filter method/fuinction in js:-
 
   - create a new array of element that gives true for a condition/filterization.
   - ex. all even array in the given digits.
@@ -1156,3 +1157,47 @@ const[state,dispatch] =userReducer(reducer,initialization);
 - where, state -> current value
          dispatch -> function to send action
          reducer -> function that updates the state
+
+virtual DOM in react js:-
+
+-> virtual dom is a lightweight copy of the real DOM.
+->like we can say->
+   -real dom=Actual house
+   - virtual dom =a blueprint(copy of the house)
+
+process of a virtual DOM->
+
+-. instaed of changing tjhe real dom every time ,react uses virtual dom for
+
+      - updates the virtual dom
+      - compares it with the previoius version
+      - changes only necessary parts in real dom.
+
+why virtual dom is useful?
+
+-faster update
+-efficient rendering
+-avoid unnecessery full page reload
+- improve performance
+
+React router DOM in react-js:-
+- react router dom is a library used in react to handle navigation between pages without reloading the whole websites.
+- take a example ->
+- /home
+- /about
+- /contact
+
+- react router lets you switch between these pages without refreshing the page .
+
+Axios in react JS:-
+- axios is a popular javascript library used to make HTTP request (API call) from the broswer.
+ - it helps you fetch data from API's
+ - works with GET,POST,PUT,PATCH,DELETE
+ - return data in a clean json format
+ - mainlly easier than fetfch()
+
+
+For installing tailwind in react-app  
+ npm install -D tailwindcss@3 postcss autoprefixer
+ npx tailwindcss init -p
+

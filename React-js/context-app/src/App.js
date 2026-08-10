@@ -1,11 +1,13 @@
+// import AxiosExample from '../../my-app/src/AxiosExample';
 import './App.css';
-import TodoApp from './Todo';
+// import TodoApp from './Todo';
 // import FormReducer from './FormReducer';
 // import { createContext,useContext,useState } from 'react';
 // import ChildA from './component/ChildA';
 // import Counter from './Counter';
 // import ShoppingCart from './ShoppingCart';
 // import FormReducer from './FormReducer';
+import AxiosExample from '../../my-app/src/AxiosExample';
 
 //s-1:-create context
 // const UserContext = createContext();
@@ -33,7 +35,8 @@ function App() {
       {/* <Counter/> */}
       {/* <ShoppingCart/> */}
       {/* <FormReducer/> */}
-      <TodoApp/>
+      {/* <TodoApp/> */}
+      <AxiosExample/>
     </div>
   );
 }

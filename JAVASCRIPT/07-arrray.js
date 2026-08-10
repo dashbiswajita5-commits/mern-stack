@@ -56,10 +56,10 @@
 
 //splice ->
 //splice (add,remove,replace)
-//let months = ["jan","march","april","june"]
+// let months = ["jan","march","april","june"]
 //console.log(months)
-//months.splice(1,0,"feb")
-//console.log(months)
+// months.splice(1,0,"feb")
+// console.log(months)
 //months.splice(4,0,"may")
 //console.log(months)
 //months.splice(0,1)
@@ -82,14 +82,14 @@
 //}
 //console.log(price)
 
-let items = [789,543,590,432,489]
-let i = 0;
-for(let val of items){
-    console.log(`value of index ${i} = ${val}`);
-    let offer = val/10;
-    items[i] = items[i]- offer;
-    console.log(`value offer after = ${items[i]}`);
-    i++
+// let items = [789,543,590,432,489]
+// let i = 0;
+// for(let val of items){
+//     console.log(`value of index ${i} = ${val}`);
+//     let offer = val/10;
+//     items[i] = items[i]- offer;
+//     console.log(`value offer after = ${items[i]}`);
+//     i++
 
-}
+// }
 

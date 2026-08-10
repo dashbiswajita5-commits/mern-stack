@@ -1,5 +1,9 @@
+import { Axios } from 'axios';
 import './App.css';
-import LoginForm from './assignment/Logi Form';
+// import Navbar from './assignment/Project.js/Navbar';
+// import VirtualDom from './VirtualDom';
+// import AxiosExample from './AxiosExample';
+// import LoginForm from './assignment/Logi Form';
 // import ToggleFavorite from './assignment/ToggleFav';
 // import TaskList from './assignment/ListDelete';
 // import CounterMulBtn from './assignment/CounterMulBtn';
@@ -38,6 +42,11 @@ import LoginForm from './assignment/Logi Form';
 // import StoreValue from './react-hooks/useRef/StoreValue';
 // import Previouscount from './react-hooks/useRef/Previouscount';
 // import RenderCount from './react-hooks/useRef/RenderCount';
+// import LoginForm from './assignment/Project.js/Project-1';
+// import Navbar from './components/Navbar';
+// import Hero from './components/Hero';
+import Navbar from './Component/Navbar';
+import Contact from './Component/Contact';
 function App(){
   return (
     <>
@@ -84,7 +93,15 @@ function App(){
      {/* <CounterMulBtn/> */}
      {/* <TaskList/> */}
      {/* <ToggleFavorite/> */}
-     <LoginForm/>
+     {/* <LoginForm/> */}
+     {/* <VirtualDom/> */}
+     {/* <AxiosExample/> */}
+     {/* <LoginForm/> */}
+     {/* <Navbar/> */}
+     {/* <Navbar /> */}
+     {/* <Hero /> */}
+     <Navbar/>
+     <Contact/>
 
   
     </>
